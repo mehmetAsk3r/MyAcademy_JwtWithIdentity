@@ -4,6 +4,7 @@ namespace JwtProject.API.Services
 {
     public interface IJwtServices
     {//Burada Token oluşturuyoruz.
-       Task<string> GenerateToken(AppUser user);
+       Task<string> GenerateTokenAsync(AppUser user);
+
     }
 }
